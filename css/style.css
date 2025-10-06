@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #1A1A2E;
+    text-transform: uppercase;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: columns;
+    width: 800px;
+    margin: 80px auto;
+    justify-content: center;
+    padding: 20px;
+}
+
+#square-section {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 8px;
+}
+
+.time {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.countdown {
+    margin: 10px;
+    border-right: 1px solid #A3A3B0;
+    padding-right: 20px;
+}
+
+.countdown:last-child {
+    border-right: none;
+}
+
+#square-section h1 {
+    font-size: 1.5rem;
+    margin: 2px 0;
+    font-weight: 600;
+    color: #A3A3B0;
+}
+
+#square-section h2 {
+    font-size: 5.5rem;
+    color: #FFD700;
+    font-weight: 600;
+}
+
+.countdown p{
+    font-size: 4.1rem;
+    font-weight: 600;
+}
+
+.countdown span {
+    color: #A3A3B0;
+}
+
+.trophy {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .8s ease;
+    position: absolute;
+}
+
+.trophy.visible {
+    opacity: 1;
+    visibility: visible;
+    position: relative;
+}
+
+#hny {
+    display: block;
+    font-size: 3rem;
+}
+
+#day{
+    color: #FFDC00;
+}
+#hours {
+    color: #32CD32;
+}
+#minutes {
+    color: #00FFFF;
+}
+#seconds{
+    color: #FF7F50;
+}

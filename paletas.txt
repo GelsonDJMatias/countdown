@@ -1,0 +1,12 @@
+Paleta Oficial Countdown 2026 (Versão Dark Futurista)
+Elemento	Cor	Descrição
+🗓️ Dias	#FFDC00	Amarelo Neon – destaque principal, vibrante e otimista.
+⏰ Horas	#32CD32	Verde Limão Brilhante – energia e progresso.
+⏱️ Minutos	#00FFFF	Ciano / Aqua – moderno, tecnológico, sensação de fluidez.
+⏳ Segundos	#FF7F50	Coral / Laranja Neon – urgência e movimento.
+🏆 Ano (2026)	#FFD700	Dourado Metálico – representa conquista, chegada e celebração.
+🌌 Fundo (background)	#1A1A2E	Azul-marinho profundo / Preto-azulado – base escura e elegante para realçar as cores neon.
+✨ Texto secundário / rótulos	#D3D3D3 ou #A3A3B0	Cinza claro neutro – mantém equilíbrio visual.
+
+text-shadow: 0 0 10px #FFDC00;
+font-family: 'Inter', sans-serif;
